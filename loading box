@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>practice 8</title>
+    <link rel="stylesheet" href="practice7.css">
+</head>
+<body>
+    <div class="loader"></div>
+    
+</body>
+</html>
+.loader{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 20px solid rgb(46, 102, 136);
+       border-top: 20px solid rgb(12, 167, 89);
+       animation-name: spin;
+       animation-duration: 3s;
+       animation-timing-function:steps(6);
+       animation-iteration-count: infinite;
+       animation-direction: normal;
+       
+} 
+ @keyframes spin {
+    from{
+        transform: rotate(0deg);
+       background-color: aqua;
+    }
+    to{ 
+        transform:rotate(360deg);
+        background-color:  black;
+    }
+ }
+
+
